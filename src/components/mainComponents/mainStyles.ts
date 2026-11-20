@@ -1,10 +1,10 @@
 
 export const mainStyle = {
-  main: `relative pt-[58px]`,
+  main: `relative`,
   herSecOverlay: 'absolute inset-x-0 bottom-0  bg-linear-to-b from-transparent via-slate-90/50 to-slate-900',
   priceSecOverlay:`pointer-events-none absolute inset-0 z-5
    bg-linear-to-b from-slate-900 via-slate-900/50 to-transparent h-40`,
-  overLay: 'w-full h-full fixed inset-x-0 top-10 z-0 duration-500 bg-slate-900 md:hidden'
+  overLay: 'w-full h-full fixed inset-x-0 top-10 z-0 duration-500 bg-slate-900/90 md:hidden animate-mobile-menu'
 } as const
 
 export const heroStyles = {
@@ -13,8 +13,8 @@ export const heroStyles = {
   title: "text-5xl font-[800] md:text-6xl m-4 text-indigo-200",
   subtitle: "text-lg text-slate-200 max-w-md mb-4 text-gray-100",
   heroBtn: `bg-linear-to-r from-blue-500 to-blue-800 
-        text-white px-[1rem] py-[1rem] font-[700] m-4 rounded-[20px] animate-bounce
-        shadow-[inset_0_1px_0_#ffffff59,0_1px_2px_#0006,0_8px_24px_-6px_#5b5bf099]
+        text-white px-[1rem] py-[1rem] font-[700] m-4 rounded-[20px] md:w-[30%] w-full
+        shadow-[inset_0_3px_0_#ffffff59,0_4px_2px_#0006,0_8px_24px_-6px_#5b5bf099]
        cursor-pointer hover:bg-transparent hover:outline-2 duration-500`,
   video: 'absolute inset-0 h-full w-full object-cover -z-10',
   overLay: 'absolute inset-0 -z-10 bg-slate-900/75',

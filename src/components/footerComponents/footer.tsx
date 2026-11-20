@@ -5,6 +5,7 @@ import { footerStyle } from "./footerStyles";
 import FooterLinks from "./footerLinks";
 import PartnersLogo from "./partnersLogo";
 import { Link } from "react-router-dom";
+import SvgDesign from "../svgDesigns/bodySvg";
 
 const quickLinks = [
     {label: "Home", to: "/"},
@@ -22,6 +23,7 @@ function Footer(){
    const year = new Date().getFullYear()
     return(
         <footer className={footerStyle.section}>
+         <SvgDesign />
             <div className={footerStyle.container}>
                <FooterLinks headingClass={footerStyle.headings} 
                listClass={footerStyle.footerList} title="Quick Links"  links={quickLinks}/>

@@ -3,6 +3,7 @@ import { TbCameraHeart } from "react-icons/tb";
 import { CiMenuBurger } from "react-icons/ci";
 import NavigationLinks from "./navigationLinks";
 import AuthButtons from "./authBottuns";
+import NavSvg from "../svgDesigns/navSvg";
 
 interface Prop{
     isMenuOpen : boolean,
@@ -13,6 +14,7 @@ function Navigation({onMenuToggle, isMenuOpen, onNavigate}: Prop){
 
     return(
         <header className={navStyles.nav}>
+            <NavSvg />
             <div className={navStyles.logoContainer}>
                <TbCameraHeart size={35} color="#C9D0DC"/>
                <p className={navStyles.logoText}>SNOMIA</p>
@@ -35,7 +37,8 @@ function Navigation({onMenuToggle, isMenuOpen, onNavigate}: Prop){
                  <AuthButtons containerClass={navMenuStyles.navButtonContainer} onAction={onNavigate} 
                   loginClass={navMenuStyles.logInBtn} signUpClass={navMenuStyles.signUpBtn}/> 
              </div>
-        </header>
+             
+      </header>
     )
 }
 export default Navigation

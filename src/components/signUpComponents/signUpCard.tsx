@@ -13,7 +13,7 @@ function SignUpCard(){
             </header>
             <div className={formCardStyles.bodyContainer}>
                 <h2 className={formCardStyles.title}>
-                    Learn From World's<br/> Best Instructor{" "}
+                    Roller Skate Training From World's<br/> Best Instructor{" "}
                     <TbWorldHeart size={34} color="green" className={formCardStyles.icon} aria-hidden="true"/>
                     <br/> Around The World.</h2>
                 <img src="/images/iceSkate1.webp" alt="Roller Skate" className={formCardStyles.image}/>

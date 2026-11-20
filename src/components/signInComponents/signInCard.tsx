@@ -12,8 +12,8 @@ function SignInCard(){
            <div className={formCardStyles.leftCircle} aria-hidden="true"/>
            <div className={formCardStyles.bodyContainer}>
            <h2 className={formCardStyles.title}>
-                    Learn From World's<br/> Best Instructor{" "}
-                    <TbWorldHeart size={34} color="amber-400" className={formCardStyles.icon} aria-hidden="true"/>
+                    Learn Skating From World's<br/> Best Instructor{" "}
+                    <TbWorldHeart size={34} color="green" className={formCardStyles.icon} aria-hidden="true"/>
                     <br/> Around The World.</h2>
                 <img src="/images/iceSkate1.webp" alt="Roller Skate" className={formCardStyles.image}/>
             </div>
